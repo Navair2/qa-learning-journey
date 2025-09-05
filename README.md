@@ -14,7 +14,7 @@ This is where I document my learning journey in **Manual Testing, API Testing, a
 - Track my progress in automation and API testing  
 
 ## 🛠️ Tools & Technologies
-- Postman / REST Assured  
+- Postman 
 - Selenium (Java)  
 - Katalon Studio  
 - Test Management Tools (e.g., Helix ALM, JIRA)  
